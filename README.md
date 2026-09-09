@@ -3,6 +3,8 @@
 
 [![Detection](https://img.shields.io/badge/focus-Sysmon%20IDs%201,11,12,13-blue.svg)](https://shields.io/)
 
+<a href="https://www.buymeacoffee.com/athomo"><img src="https://img.buymeacoffee.com/button-api/?text=Comprame%20un%20cafecito&emoji=&slug=athomo&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" /></a>
+
 ## Descripción
 
 Este repositorio contiene una configuración XML para Sysmon, basada en Olaf Hartong, pero **modificada** añadiendo o ajustando reglas específicamente para los **Event IDs 1, 11, 12 y 13**.
